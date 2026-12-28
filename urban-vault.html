@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Vault, by Faleesha Manzoor</title>
+<meta name="description" content="Urban Vault rents out offices. The reels filmed the people.">
+<meta property="og:title" content="Urban Vault, by Faleesha Manzoor">
+<meta property="og:description" content="Urban Vault rents out offices. The reels filmed the people.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://suikoshurr.github.io/Faleesha/media/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #F6B4D0; }
+h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
+a { color: inherit; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.credit span { transition: font-stretch 420ms cubic-bezier(.2,.9,.25,1); }
+.p-only { display: none; }
+@media (max-width: 760px) { .p-only { display: block; } .d-only { display: none !important; } .lift { margin-top: 0 !important; } }
+@media (prefers-reduced-motion: reduce) { .credit span { transition: none; } }
+.nm { display: inline-grid; gap: 2px; font-family: 'Anybody','Arial Black',sans-serif; font-weight: 900; line-height: 0.8; font-size: 27px; text-decoration: none; padding: 10px 0; }
+.nm > span { display: flex; min-width: 142px; justify-content: space-between; }
+.nm i { font-style: normal; font-stretch: 96%; transition: font-stretch 320ms cubic-bezier(.2,.9,.25,1); animation: nm-say 900ms cubic-bezier(.3,.7,.3,1) 1 backwards; }
+.nm > span + span i { font-stretch: 90%; }
+.nm > span:hover i { font-stretch: 66%; }
+.nm > span i:hover { font-stretch: 150%; }
+.nm > span i:hover + i, .nm > span i:has(+ i:hover) { font-stretch: 118%; }
+.nm:focus-visible i { font-stretch: 110%; }
+@keyframes nm-say { 45% { font-stretch: 150%; } }
+.cur { position: fixed; inset: 0; z-index: 90; overflow: hidden; visibility: hidden; pointer-events: none; animation: cur-lift 760ms cubic-bezier(.76,0,.2,1) 3200ms backwards; }
+.cur.go { animation: cur-go 760ms cubic-bezier(.76,0,.2,1) backwards; }
+.cur.out { visibility: visible; pointer-events: auto; animation: cur-out 460ms cubic-bezier(.6,0,.15,1); }
+.cur-w { position: absolute; left: 0; right: 0; bottom: max(calc(100% - 100vh), calc(100% - 960px), 0px); padding: 0 clamp(20px,4vw,60px) clamp(20px,3vw,44px); display: flex; align-items: flex-end; font-family: 'Anybody','Arial Black',sans-serif; font-weight: 900; line-height: 0.8; letter-spacing: -0.02em; white-space: pre; }
+.cur-w > span { font-stretch: 96%; animation: cur-say 1100ms cubic-bezier(.45,0,.55,1) infinite; }
+@keyframes cur-say { 0%, 100% { font-stretch: 60%; } 45% { font-stretch: 140%; } }
+@keyframes cur-lift { from { visibility: visible; transform: none; } to { visibility: visible; transform: translateY(-101%); } }
+@keyframes cur-go { from { visibility: visible; transform: none; } to { visibility: visible; transform: translateY(-101%); } }
+@keyframes cur-out { from { transform: translateY(101%); } to { transform: none; } }
+body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !important; }
+@media (max-width: 760px) { .nm { font-size: 22px; } .nm > span { min-width: 126px; } }
+@media print { .cur { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cur { display: none; } .nm i { animation: none; transition: none; } }
+.bh { display: flex; flex-direction: column; min-height: min(100vh, 860px); }
+.bh-mid { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: clamp(28px,4vw,56px) clamp(20px,4vw,60px); }
+.bh-facts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px clamp(20px,3vw,48px); margin: 0; padding: 0 clamp(20px,4vw,60px) clamp(32px,3.4vw,52px); }
+.bh-facts dt { font-weight: 600; font-size: 17px; }
+.bh-facts dd { font-family: 'Anybody','Arial Black',sans-serif; font-size: clamp(21px,1.9vw,28px); font-stretch: 80%; font-weight: 800; line-height: 1.08; letter-spacing: -0.01em; margin-top: 6px; }
+.bh-line { font-size: clamp(20px,1.9vw,28px); line-height: 1.35; font-weight: 500; }
+@media (max-width: 860px) { .bh { min-height: 0; } .bh-facts { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 420px) { .bh-facts dd { font-size: 20px; } }
+.uv { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: clamp(6px,0.9vw,14px); font-family: 'Anybody','Arial Black',sans-serif; font-weight: 900; font-stretch: 100%; font-size: clamp(50px,15vw,216px); line-height: 1; }
+.uv span { display: flex; align-items: center; justify-content: center; aspect-ratio: 6 / 5; background: #F6B4D0; color: #BF1E0C; transition: background-color 160ms linear, color 160ms linear; animation: uv-on 1ms linear backwards; }
+.uv span.off { background: #9E1508; color: #F6B4D0; }
+@keyframes uv-on { from { background: #9E1508; color: #9E1508; } }
+@media (hover: hover) { .uv span:hover { background: #FFF7FA; color: #BF1E0C; } }
+@media (prefers-reduced-motion: reduce) { .uv span { animation: none; transition: none; } }
+</style>
+</helmet>
+<div style="background:#F6B4D0; color:#26070F; font-family:'Schibsted Grotesk',system-ui,sans-serif; font-size:18px; line-height:1.5; overflow:hidden; min-height:100vh;" onClick="{{ turn }}">
+<sc-if value="{{ cur.show }}" hint-placeholder-val="{{ false }}"><div class="{{ cur.cls }}" aria-hidden="true" style="background:{{ cur.bg }}; color:{{ cur.fg }};"><div class="cur-w" style="font-size:{{ cur.size }}; opacity:{{ cur.ink }};"><sc-for list="{{ cur.letters }}" as="l" hint-placeholder-count="6"><span style="animation-delay:{{ l.d }};">{{ l.c }}</span></sc-for></div></div></sc-if>
+<div class="bh" style="background:#BF1E0C; color:#FFF7FA;">
+  <nav style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:flex; align-items:center; gap:clamp(16px,2.4vw,36px); padding-top:18px; padding-bottom:18px; font-weight:600; font-size:17px; color:#FFF7FA; position:relative; z-index:1;">
+    <a href="index.html" class="nm" aria-label="Faleesha Manzoor, home" style="margin-right:auto; color:#F6B4D0;"><span><i style="animation-delay:1100ms;">F</i><i style="animation-delay:1145ms;">A</i><i style="animation-delay:1190ms;">L</i><i style="animation-delay:1235ms;">E</i><i style="animation-delay:1280ms;">E</i><i style="animation-delay:1325ms;">S</i><i style="animation-delay:1370ms;">H</i><i style="animation-delay:1415ms;">A</i></span><span><i style="animation-delay:1200ms;">M</i><i style="animation-delay:1245ms;">A</i><i style="animation-delay:1290ms;">N</i><i style="animation-delay:1335ms;">Z</i><i style="animation-delay:1380ms;">O</i><i style="animation-delay:1425ms;">O</i><i style="animation-delay:1470ms;">R</i></span></a>
+    <a href="index.html" style="text-decoration:none; padding:10px 0;">Work</a>
+    <a class="d-only" href="index.html" style="text-decoration:none; padding:10px 0;">About</a>
+    <a class="d-only" href="my-story.html" style="text-decoration:none; padding:10px 0;">My story</a>
+    <a href="mailto:faleshamanzoor@gmail.com" style="padding:10px 0;">Email me</a>
+  </nav>
+  <div class="bh-mid"><h1 class="uv" aria-label="Urban Vault"><span aria-hidden="true" style="animation-delay:2280ms;">U</span><span aria-hidden="true" style="animation-delay:1760ms;">R</span><span aria-hidden="true" style="animation-delay:2540ms;">B</span><span aria-hidden="true" style="animation-delay:1500ms;">A</span><span aria-hidden="true" style="animation-delay:2020ms;">N</span><span aria-hidden="true" style="animation-delay:2670ms;">V</span><span aria-hidden="true" style="animation-delay:1890ms;">A</span><span aria-hidden="true" class="off" style="animation-delay:2410ms;">U</span><span aria-hidden="true" style="animation-delay:1630ms;">L</span><span aria-hidden="true" style="animation-delay:2150ms;">T</span></h1><p class="bh-line" style="margin-top:clamp(24px,2.6vw,40px);">Offices for other companies, ready to walk into.</p></div>
+  <dl class="bh-facts"><div><dt style="color:#F6B4D0;">Since</dt><dd>2018, self-funded</dd></div><div><dt style="color:#F6B4D0;">Runs</dt><dd>Managed offices for companies</dd></div><div><dt style="color:#F6B4D0;">Reach</dt><dd>Bengaluru, Pune, NCR, Mumbai and Chennai</dd></div><div><dt style="color:#F6B4D0;">Business</dt><dd>42,000 seats in 2.58 million sq ft</dd></div></dl>
+</div>
+<div style="background:#0D3B2C; color:#FFF7FA;">
+    <header style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(56px,6vw,96px);">
+    <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(40px,7.4vw,108px); font-stretch:68%; font-weight:900; line-height:0.92; letter-spacing:-0.015em; color:#F6B4D0;">Urban Vault rents out offices.<br>We filmed the people.</h2>
+  </header>
+  <div style="margin-top:clamp(28px,3.5vw,52px);"><img src="media/uv-drone.jpg" alt="Drone view of people standing in the shape of the Urban Vault logo" style="width:100%; height:clamp(260px,50vw,720px); object-fit:cover; object-position:50% 45%; display:block;"></div>
+  <dl style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:grid; grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr)); gap:28px; column-gap:56px; padding-top:clamp(40px,4vw,64px); padding-bottom:clamp(56px,7vw,104px); color:#F6B4D0;">
+        <div style="display:flex; flex-wrap:wrap; gap:4px 28px; align-items:baseline;">
+          <dt style="flex:0 0 130px; text-align:left; font-weight:600; font-size:18px;">My jobs</dt>
+          <dd style="flex:1 1 300px; font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(26px,2.7vw,40px); font-stretch:78%; font-weight:800; line-height:1.02; letter-spacing:-0.015em;">Pitch, scripts, acting, client contact</dd>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px 28px; align-items:baseline;">
+          <dt style="flex:0 0 130px; text-align:left; font-weight:600; font-size:18px;">Channels</dt>
+          <dd style="flex:1 1 300px; font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(26px,2.7vw,40px); font-stretch:78%; font-weight:800; line-height:1.02; letter-spacing:-0.015em;">Instagram and LinkedIn</dd>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px 28px; align-items:baseline;">
+          <dt style="flex:0 0 130px; text-align:left; font-weight:600; font-size:18px;">Made with</dt>
+          <dd style="flex:1 1 300px; font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(26px,2.7vw,40px); font-stretch:78%; font-weight:800; line-height:1.02; letter-spacing:-0.015em;">The crew at Nine Oh Nine</dd>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px 28px; align-items:baseline;">
+          <dt style="flex:0 0 130px; text-align:left; font-weight:600; font-size:18px;">Client</dt>
+          <dd style="flex:1 1 300px; font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(26px,2.7vw,40px); font-stretch:78%; font-weight:800; line-height:1.02; letter-spacing:-0.015em;">Urban Vault, offices for 300+ startups</dd>
+        </div>
+  </dl>
+  <section style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px);">
+    <div style="display:flex; flex-wrap:wrap; gap:clamp(20px,3vw,48px); align-items:flex-start; padding-bottom:clamp(56px,7vw,104px);">
+      <div style="flex:1 1 320px;"><h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(34px,3.9vw,58px); font-stretch:74%; font-weight:900; line-height:0.96; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">The pitch: fewer desks</h2><p style="font-size:clamp(18px,1.4vw,21px); line-height:1.5; margin-top:20px; max-width:440px;">The brief was to grow their presence and bring out the stories inside the buildings. I pitched the people behind the space: housekeeping, design teams, the ones who keep it running.</p><div style="display:flex; align-items:flex-start; gap:10px; margin-top:20px; max-width:440px; color:#F6B4D0;"><svg role="img" aria-label="Views:" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:24px; height:24px; flex:none;"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg><p style="font-size:17px; line-height:24px;"><b style="font-weight:700;">Close to 40K</b> on the reel about them</p></div></div>
+      <div style="flex:1.9 1 340px; display:flex; flex-wrap:wrap; gap:16px;"><div style="flex:1 1 160px;"><img src="media/uv-shining.jpg" alt="Reel title card: who keep Urban Vault shining" style="width:100%; aspect-ratio:9 / 14; object-fit:cover; display:block;"></div><div style="flex:1.35 1 160px;"><div style="position:relative; aspect-ratio:9 / 16; background:#000; overflow:hidden;"><video ref="{{ team.ref }}" src="media/reel-introducing-the-people-who-run-urban-vaul.mp4" poster="media/uv-growposter.jpg" preload="none" muted="{{ team.muted }}" loop="{{ true }}" playsInline="{{ true }}" onPlay="{{ team.started }}" onPause="{{ team.stopped }}" aria-label="Reel introducing the people who run Urban Vault, 90 seconds" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"></video><button type="button" onClick="{{ team.toggle }}" aria-label="{{ team.toggleLabel }}" style="position:absolute; inset:0; width:100%; height:100%; border:0; padding:0; background:transparent; cursor:pointer;"></button><button type="button" onClick="{{ team.press }}" style="position:absolute; left:0; bottom:0; min-height:48px; padding:0 18px; border:0; cursor:pointer; background:#F6B4D0; color:#26070F; font-family:'Anybody','Arial Black',sans-serif; font-size:17px; font-stretch:90%; font-weight:800; line-height:1; white-space:nowrap;">{{ team.label }}</button></div></div></div>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:clamp(20px,3vw,48px); align-items:flex-start; padding-bottom:clamp(56px,7vw,104px);">
+      <div style="flex:1 1 320px;"><h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(34px,3.9vw,58px); font-stretch:74%; font-weight:900; line-height:0.96; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">The reels: write it, then be in it</h2><p style="font-size:clamp(18px,1.4vw,21px); line-height:1.5; margin-top:20px; max-width:440px;">I came up with the formats, wrote the scripts and acted in several. In the calendar, brand posts sat next to everyday stories, to keep the page from reading like a brochure.</p><div style="display:flex; align-items:flex-start; gap:10px; margin-top:20px; max-width:440px; color:#F6B4D0;"><svg role="img" aria-label="Views:" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:24px; height:24px; flex:none;"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg><p style="font-size:17px; line-height:24px;"><b style="font-weight:700;">About 30K</b> on the "Meet me at the Urban Vault in HSR" reel</p></div></div>
+      <div style="flex:1.9 1 340px; display:flex; flex-wrap:wrap; gap:16px;"><div style="flex:1.35 1 160px;"><div style="position:relative; aspect-ratio:9 / 16; background:#000; overflow:hidden;"><video ref="{{ hsr.ref }}" src="media/urban-vault-hsr-reel-two-friends-on-the-phone.mp4" poster="media/uv-hsrposter.jpg" preload="none" muted="{{ hsr.muted }}" loop="{{ true }}" playsInline="{{ true }}" onPlay="{{ hsr.started }}" onPause="{{ hsr.stopped }}" aria-label="Urban Vault HSR reel: two friends on the phone, each waiting at a different Urban Vault, 30 seconds" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"></video><button type="button" onClick="{{ hsr.toggle }}" aria-label="{{ hsr.toggleLabel }}" style="position:absolute; inset:0; width:100%; height:100%; border:0; padding:0; background:transparent; cursor:pointer;"></button><button type="button" onClick="{{ hsr.press }}" style="position:absolute; left:0; bottom:0; min-height:48px; padding:0 18px; border:0; cursor:pointer; background:#F6B4D0; color:#26070F; font-family:'Anybody','Arial Black',sans-serif; font-size:17px; font-stretch:90%; font-weight:800; line-height:1; white-space:nowrap;">{{ hsr.label }}</button></div></div><div style="flex:1 1 160px;"><img src="media/uv-rain.jpg" alt="Behind the scenes reel shot on a rainy workday" style="width:100%; aspect-ratio:9 / 14; object-fit:cover; display:block;"></div></div>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:clamp(20px,3vw,48px); align-items:flex-start; padding-bottom:clamp(56px,7vw,104px);">
+      <div style="flex:1 1 320px;"><h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(34px,3.9vw,58px); font-stretch:74%; font-weight:900; line-height:0.96; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">The launch: a studio of their own</h2><p style="font-size:clamp(18px,1.4vw,21px); line-height:1.5; margin-top:20px; max-width:440px;">When Urban Vault opened a podcast studio, I planned the rollout and was the main contact for their marketing team.</p></div>
+      <div style="flex:1.9 1 340px; display:flex; flex-wrap:wrap; gap:16px;"><div style="flex:1 1 260px;"><img src="media/uv-onair.jpg" alt="Neon on air sign at the Urban Vault studio" style="width:100%; aspect-ratio:16 / 9; object-fit:cover; display:block;"></div><div style="flex:1 1 260px;"><img src="media/uv-mic.jpg" alt="A guest talking into a studio microphone" style="width:100%; aspect-ratio:16 / 9; object-fit:cover; display:block;"></div><div style="flex:1 1 520px;"><img src="media/uv-set.jpg" alt="Two people recording a podcast at the studio" style="width:100%; aspect-ratio:16 / 9; object-fit:cover; display:block;"></div></div>
+    </div>
+  </section>
+  </div>
+  <footer id="contact" style="background:#BF1E0C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(48px,6vw,88px); padding-bottom:40px;">
+    <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:12px clamp(12px,1.6vw,28px); color:#F6B4D0;">
+      <span style="flex:none; font-weight:600; font-size:clamp(17px,1.6vw,23px); color:#FFF7FA;">Next client</span>
+      <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(72px,19vw,275px); font-stretch:150%; font-weight:900; line-height:0.8; letter-spacing:-0.015em;">YOU?</h2>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:32px; margin-top:clamp(40px,5vw,72px);">
+      <p style="font-size:clamp(20px,1.8vw,26px); line-height:1.35; max-width:520px;">Tell me what you sell and who you want talking about it. A rough idea is plenty.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:14px;">
+        <a href="mailto:faleshamanzoor@gmail.com" style="display:inline-flex; align-items:center; min-height:60px; padding:0 30px; background:#F6B4D0; color:#26070F; font-family:'Anybody','Arial Black',sans-serif; font-size:20px; font-stretch:90%; font-weight:800; line-height:1; letter-spacing:-0.015em; text-decoration:none;">Email me</a>
+        <a href="https://www.linkedin.com/in/faleesha-manzoor-287976224/" style="display:inline-flex; align-items:center; min-height:60px; padding:0 30px; box-shadow:inset 0 0 0 3px #F6B4D0; font-family:'Anybody','Arial Black',sans-serif; font-size:20px; font-stretch:90%; font-weight:800; line-height:1; letter-spacing:-0.015em; text-decoration:none;">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5185}}'>
+class Component extends DCLogic {
+  curHere = 'urban-vault.html';
+  curPages = {"index.html": {"label": "Faleesha", "bg": "#BF1E0C", "fg": "#F6B4D0", "size": 14.8}, "urban-vault.html": {"label": "Urban Vault", "bg": "#F6B4D0", "fg": "#BF1E0C", "size": 12.4}, "wrogn.html": {"label": "WROGN", "bg": "#BF1E0C", "fg": "#F6B4D0", "size": 16.6}, "meragi.html": {"label": "Meragi", "bg": "#F6B4D0", "fg": "#0D3B2C", "size": 16.8}, "my-story.html": {"label": "My story", "bg": "#FFF7FA", "fg": "#BF1E0C", "size": 14.6}};
+  state = { playing: {}, sound: null };
+  els = {}; refs = {}; userPaused = {};
+  makeRef(k) { return this.refs[k] || (this.refs[k] = (el) => { this.els[k] = el; if (el) el.muted = this.state.sound !== k; }); }
+  start(k) { const v = this.els[k]; if (!v) return; const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+  setSound(k) { Object.keys(this.els).forEach((i) => { if (this.els[i]) this.els[i].muted = i !== k; }); this.setState({ sound: k }); }
+  componentDidMount() {
+    this.curInit();
+    this.still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onStill = () => { if (this.still.matches) Object.values(this.els).forEach((v) => v && v.pause()); };
+    this.still.addEventListener('change', this.onStill);
+    this.seen = new IntersectionObserver((list) => list.forEach((e) => {
+      const k = Object.keys(this.els).find((i) => this.els[i] === e.target);
+      if (!k) return;
+      if (!e.isIntersecting) { e.target.pause(); if (this.state.sound === k) this.setSound(null); }
+      else if (!this.still.matches && !this.userPaused[k]) this.start(k);
+    }), { threshold: 0.4 });
+    Object.values(this.els).forEach((v) => v && this.seen.observe(v));
+  }
+  componentWillUnmount() { this.curEnd(); if (this.seen) this.seen.disconnect(); if (this.still) this.still.removeEventListener('change', this.onStill); }
+  reel(k, name) {
+    const on = !!this.state.playing[k], loud = this.state.sound === k;
+    const mark = (v) => this.setState((s) => ({ playing: { ...s.playing, [k]: v } }));
+    const toggle = () => { const v = this.els[k]; if (!v) return; if (v.paused) { this.userPaused[k] = false; this.start(k); } else { this.userPaused[k] = true; v.pause(); } };
+    return {
+      ref: this.makeRef(k), muted: !loud, toggle,
+      toggleLabel: (on ? 'Pause ' : 'Play ') + name,
+      label: !on ? 'Play the reel' : loud ? 'Mute' : 'Turn sound on',
+      press: () => { if (!on) toggle(); else this.setSound(loud ? null : k); },
+      started: () => mark(true), stopped: () => mark(false),
+    };
+  }
+  pageVals() { return { hsr: this.reel('hsr', 'the HSR reel'), team: this.reel('team', 'the team reel') }; }
+  curInit() {
+    if (typeof window === 'undefined') return;
+    this.curStill = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let quick = false;
+    try { quick = Date.now() - Number(sessionStorage.getItem('fm-turn') || 0) < 6000; sessionStorage.removeItem('fm-turn'); } catch (e) {}
+    const wait = (ms) => new Promise((r) => { this.curT = (this.curT || []).concat(setTimeout(r, ms)); });
+    const type = document.fonts && document.fonts.load ? document.fonts.load("900 40px 'Anybody'").catch(() => {}) : Promise.resolve();
+    const pic = document.querySelector('header img, h1 ~ * img, img');
+    const seen = !pic || pic.complete ? Promise.resolve() : new Promise((r) => { pic.addEventListener('load', r, { once: true }); pic.addEventListener('error', r, { once: true }); });
+    Promise.race([type, wait(700)]).then(() => { if (!this.curGone) this.setState({ curInk: true }); });
+    Promise.all([wait(quick ? 420 : 1150), Promise.race([Promise.all([type, seen]), wait(2600)])]).then(() => {
+      if (this.curGone || this.state.curMode === 'out') return;
+      this.setState({ curMode: 'go' });
+      wait(820).then(() => { if (!this.curGone && this.state.curMode === 'go') this.setState({ curMode: 'off' }); });
+    });
+    this.curBack = (e) => { if (e.persisted) this.setState({ curMode: 'off' }); };
+    window.addEventListener('pageshow', this.curBack);
+  }
+  curEnd() { this.curGone = true; (this.curT || []).forEach(clearTimeout); if (this.curBack) window.removeEventListener('pageshow', this.curBack); }
+  curTurn(e) {
+    if (this.curPass || !this.curStill || this.curStill.matches || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (document.body.hasAttribute('data-dc-editor-on')) return;
+    const a = e.target.closest && e.target.closest('a[href]');
+    const file = a && a.getAttribute('href').split('#')[0];
+    if (!file || !this.curPages[file] || file === this.curHere) return;
+    e.preventDefault();
+    if (this.state.curMode === 'out') return;
+    this.setState({ curMode: 'out', curTo: file, curInk: true });
+    setTimeout(() => {
+      try { sessionStorage.setItem('fm-turn', String(Date.now())); } catch (x) {}
+      this.curPass = true; a.click(); this.curPass = false;
+      setTimeout(() => { if (!this.curGone) this.setState({ curMode: 'go' }); }, 2500);
+    }, 470);
+  }
+  renderVals() {
+    const st = this.state || {}, mode = st.curMode || 'load', to = this.curPages[st.curTo || this.curHere];
+    this.curClick = this.curClick || ((e) => this.curTurn(e));
+    return {
+      ...this.pageVals(),
+      turn: this.curClick,
+      cur: {
+        show: mode !== 'off', cls: mode === 'load' ? 'cur' : 'cur ' + mode, bg: to.bg, fg: to.fg, ink: st.curInk ? 1 : 0,
+        size: 'min(' + to.size + 'vw, 60vh)',
+        letters: to.label.split('').map((c, i) => ({ c, d: (i * 90 - 1100) + 'ms' })),
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
