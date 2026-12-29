@@ -56,7 +56,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
 @media (prefers-reduced-motion: reduce) { .cur { display: none; } .nm i { animation: none; transition: none; } }
 .bh { display: flex; flex-direction: column; min-height: min(100vh, 860px); }
 .bh-mid { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: clamp(28px,4vw,56px) clamp(20px,4vw,60px); }
-.bh-facts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px clamp(20px,3vw,48px); margin: 0; padding: 0 clamp(20px,4vw,60px) clamp(32px,3.4vw,52px); }
+.bh-facts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px clamp(20px,3vw,48px); margin: 0; padding: 0 clamp(20px,4vw,60px) clamp(44px,5vw,80px); }
 .bh-facts dt { font-weight: 600; font-size: 17px; }
 .bh-facts dd { font-family: 'Anybody','Arial Black',sans-serif; font-size: clamp(21px,1.9vw,28px); font-stretch: 80%; font-weight: 800; line-height: 1.08; letter-spacing: -0.01em; margin-top: 6px; }
 .bh-line { font-size: clamp(20px,1.9vw,28px); line-height: 1.35; font-weight: 500; }
@@ -86,11 +86,11 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
   <dl class="bh-facts"><div><dt style="color:#0D3B2C;">Since</dt><dd>2014, co-created by Virat Kohli</dd></div><div><dt style="color:#0D3B2C;">Sells</dt><dd>Clothes, shoes and accessories</dd></div><div><dt style="color:#0D3B2C;">Reach</dt><dd>631K followers on Instagram</dd></div><div><dt style="color:#0D3B2C;">Business</dt><dd>₹244 crore revenue in FY26</dd></div></dl>
 </div>
 <div style="background:#26070F; color:#FFF7FA;">
-    <header style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(56px,6vw,96px);">
+    <header style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(80px,10vw,160px);">
     <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(40px,8.6vw,126px); font-stretch:72%; font-weight:900; line-height:0.9; letter-spacing:-0.015em; color:#F6B4D0;">100 diamond pieces<br>for men. <span style="font-stretch:118%;">98</span> sold<br>in a week.</h2>
   </header>
   <div style="display:flex; margin-top:clamp(28px,3.5vw,52px);"><div style="flex:1 1 0; min-width:0; "><img src="media/teaser-post-asking-since-when-diamonds-were-on-crop.jpg" alt="Teaser post asking since when diamonds were only for women" style="width:100%; aspect-ratio:4 / 5; object-fit:cover; display:block;"></div><div style="flex:1 1 0; min-width:0; "><img src="media/teaser-post-of-a-black-rock-crop.jpg" alt="Teaser post of a black rock" style="width:100%; aspect-ratio:4 / 5; object-fit:cover; display:block;"></div><div style="flex:1 1 0; min-width:0; "><img src="media/the-rock-breaking-open-to-show-a-diamond-stud-crop.jpg" alt="The rock breaking open to show a diamond stud" style="width:100%; aspect-ratio:4 / 5; object-fit:cover; display:block;"></div><div style="flex:1 1 0; min-width:0; "><img src="media/launch-portrait-of-a-man-wearing-a-diamond-stu-crop.jpg" alt="Launch portrait of a man wearing a diamond stud" style="width:100%; aspect-ratio:4 / 5; object-fit:cover; display:block;"></div></div>
-  <section style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,80px); padding-top:clamp(40px,5vw,72px); padding-bottom:clamp(56px,7vw,104px);">
+  <section style="padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,80px); padding-top:clamp(56px,7vw,112px); padding-bottom:clamp(80px,10.5vw,168px);">
     <div style="flex:1.2 1 320px;">
       <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(34px,3.9vw,58px); font-stretch:74%; font-weight:900; line-height:0.96; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">First, the feed disappeared</h2>
       <p style="font-size:clamp(18px,1.5vw,22px); line-height:1.5; margin-top:20px; max-width:560px;">Diamonds usually get sold as a gift for her. WROGN and Aukera pitched them as a statement for him: 100 numbered pieces, one Valentine's drop. The brand archived its existing Instagram and rebuilt the page as a teaser. PR, creators, paid media and pre-booking did the rest.</p>
@@ -111,7 +111,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
     </dl>
   </section></div>
 
-  <section class="duo" style="background:#F6B4D0; color:#26070F; padding:clamp(56px,6vw,96px) clamp(20px,4vw,60px);">
+  <section class="duo" style="background:#F6B4D0; color:#26070F; padding:clamp(80px,10vw,160px) clamp(20px,4vw,60px);">
     <div class="duo-a"><div style="position:relative; aspect-ratio:9 / 16; background:#000; overflow:hidden;"><video ref="{{ real.ref }}" src="media/wro-real.mp4" poster="media/wro-p-real.jpg" preload="none" muted="{{ real.muted }}" loop="{{ true }}" playsInline="{{ true }}" onPlay="{{ real.started }}" onPause="{{ real.stopped }}" aria-label="WROGN But Real film with Ibrahim Ali Khan, 36 seconds" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"></video><button type="button" onClick="{{ real.toggle }}" aria-label="{{ real.toggleLabel }}" style="position:absolute; inset:0; width:100%; height:100%; border:0; padding:0; background:transparent; cursor:pointer;"></button><button type="button" onClick="{{ real.press }}" style="position:absolute; left:0; bottom:0; min-height:48px; padding:0 18px; border:0; cursor:pointer; background:#BF1E0C; color:#FFF7FA; font-family:'Anybody','Arial Black',sans-serif; font-size:17px; font-stretch:90%; font-weight:800; line-height:1; white-space:nowrap;">{{ real.label }}</button></div><h3 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(24px,2.2vw,32px); font-stretch:78%; font-weight:800; line-height:1.05; letter-spacing:-0.015em; margin-top:18px; color:#BF1E0C;">The film</h3><p style="font-size:18px; line-height:1.45; margin-top:6px;">Ibrahim Ali Khan in the back of a van, telling you perfection is overrated.</p></div>
     <div class="duo-t">
       <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-weight:900; letter-spacing:-0.015em; color:#0D3B2C;"><span style="display:block; font-size:clamp(100px,13.4vw,194px); font-stretch:86%; line-height:0.82;">2M+</span><span style="display:block; font-size:clamp(46px,6.1vw,88px); font-stretch:74%; line-height:0.95; margin-top:14px;">views. Twice.</span></h2>
@@ -120,7 +120,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
     <div class="duo-b"><div style="position:relative; aspect-ratio:9 / 16; background:#000; overflow:hidden;"><video ref="{{ bts.ref }}" src="media/wro-bts.mp4" poster="media/wro-p-bts.jpg" preload="none" muted="{{ bts.muted }}" loop="{{ true }}" playsInline="{{ true }}" onPlay="{{ bts.started }}" onPause="{{ bts.stopped }}" aria-label="Behind the scenes with Ibrahim Ali Khan on the WROGN and Myntra shoot, 38 seconds" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"></video><button type="button" onClick="{{ bts.toggle }}" aria-label="{{ bts.toggleLabel }}" style="position:absolute; inset:0; width:100%; height:100%; border:0; padding:0; background:transparent; cursor:pointer;"></button><button type="button" onClick="{{ bts.press }}" style="position:absolute; left:0; bottom:0; min-height:48px; padding:0 18px; border:0; cursor:pointer; background:#BF1E0C; color:#FFF7FA; font-family:'Anybody','Arial Black',sans-serif; font-size:17px; font-stretch:90%; font-weight:800; line-height:1; white-space:nowrap;">{{ bts.label }}</button></div><h3 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(24px,2.2vw,32px); font-stretch:78%; font-weight:800; line-height:1.05; letter-spacing:-0.015em; margin-top:18px; color:#BF1E0C;">The bloopers</h3><p style="font-size:18px; line-height:1.45; margin-top:6px;">"Our favorite intern" between takes on the WROGN x Myntra shoot, spilling his drink. Again.</p></div>
   </section>
 
-    <section style="background:#BF1E0C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,88px); align-items:center; padding-top:clamp(56px,6vw,96px); padding-bottom:clamp(56px,6vw,96px);">
+    <section style="background:#BF1E0C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,88px); align-items:center; padding-top:clamp(80px,10vw,160px); padding-bottom:clamp(80px,10vw,160px);">
     <div style="flex:1.9 1 330px; min-width:0;">
       <p style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(26px,3vw,44px); font-stretch:78%; font-weight:800; line-height:1.02; letter-spacing:-0.015em; text-wrap:balance;">A discount code the finance team wasn't supposed to notice</p>
       <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(54px,12.4vw,180px); font-stretch:92%; font-weight:900; line-height:0.9; letter-spacing:-0.015em; color:#F6B4D0; margin-top:clamp(20px,2.4vw,36px); white-space:nowrap;">₹4-5 lakh</h2>
@@ -129,7 +129,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
     <div style="flex:0 1 300px; margin:0 auto;"><img src="media/instagram-chat-where-wrogn-sends-a-new-followe.png" alt="Instagram chat where WROGN sends a new follower a discount code to use before the finance team notices" style="width: 100%; height: auto; display: block; aspect-ratio: 597 / 1038; object-fit: contain"></div>
   </section>
 
-  <section style="background:#F6B4D0; color:#26070F; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(56px,6vw,96px); padding-bottom:clamp(56px,6vw,96px);">
+  <section style="background:#F6B4D0; color:#26070F; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(80px,10vw,160px); padding-bottom:clamp(80px,10vw,160px);">
     <div style="display:flex; flex-wrap:wrap; gap:clamp(28px,4vw,64px); align-items:flex-end;">
       <div style="flex:1.3 1 320px;">
         <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(42px,6.6vw,98px); font-stretch:70%; font-weight:900; line-height:0.92; letter-spacing:-0.015em; color:#0D3B2C;">The penguin got 5,860 likes</h2>
@@ -139,7 +139,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
     </div>
   </section>
 
-  <section style="background:#0D3B2C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(56px,6vw,96px); padding-bottom:clamp(56px,6vw,96px); display:flex; flex-direction:column; gap:clamp(56px,6vw,96px);">
+  <section style="background:#0D3B2C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(80px,10vw,160px); padding-bottom:clamp(80px,10vw,160px); display:flex; flex-direction:column; gap:clamp(72px,9vw,144px);">
     <div style="display:flex; flex-wrap:wrap; gap:clamp(24px,4vw,64px); align-items:center;">
       <div style="flex:1 1 320px;"><h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(34px,3.9vw,58px); font-stretch:74%; font-weight:900; line-height:0.96; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">Win Virat Kohli's signed bat</h2><p style="font-size:clamp(18px,1.4vw,21px); line-height:1.5; margin-top:20px; max-width:440px;">I ran contests around launches and big days. I kept the prizes selective, to protect how the brand felt.</p></div>
       <div style="flex:1.7 1 330px; display:flex; gap:clamp(6px,.8vw,12px);"><div style="flex:1 1 0; min-width:0; "><img src="media/contest-post-with-virat-kohli-and-a-signed-bat-crop.jpg" alt="Contest post with Virat Kohli and a signed bat" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; "></div><div style="flex:1 1 0; min-width:0; "><img src="media/contest-post-with-a-cricket-jersey-over-stadiu-crop.jpg" alt="Contest post with a cricket jersey over stadium seats" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; "></div><div style="flex:1 1 0; min-width:0; "><img src="media/contest-post-asking-what-your-sneakers-would-s-crop.jpg" alt="Contest post asking what your sneakers would say" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; "></div><div style="flex:1 1 0; min-width:0; "><img src="media/secret-santa-contest-post-crop.jpg" alt="Secret Santa contest post" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; "></div></div>
@@ -150,7 +150,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
     </div>
   </section>
 
-  <section style="background:#26070F; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(56px,6vw,96px); padding-bottom:clamp(56px,6vw,96px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,88px); align-items:center;">
+  <section style="background:#26070F; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(80px,10vw,160px); padding-bottom:clamp(80px,10vw,160px); display:flex; flex-wrap:wrap; gap:clamp(32px,5vw,88px); align-items:center;">
     <div style="flex:0 1 340px; margin:0 auto;"><img src="media/ibrahim-ali-khan-in-the-wrogn-brand-film-with.jpg" alt="Ibrahim Ali Khan in the WROGN brand film, with the subtitle: but, we also saw what that did to you" style="width: 100%; height: auto; display: block; aspect-ratio: 765 / 1317; object-fit: contain"></div>
     <div style="flex:1.6 1 330px;">
       <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(38px,5.2vw,78px); font-stretch:74%; font-weight:900; line-height:0.94; letter-spacing:-0.015em; color:#F6B4D0; text-wrap:balance;">A brand film about quitting the hustle</h2>
@@ -172,7 +172,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
       <a href="https://www.instagram.com/staywrogn/" style="display:inline-block; margin-top:32px; padding:10px 0; font-weight:600; font-size:20px; color:#F6B4D0;">See WROGN on Instagram</a>
     </div>
   </section>
-  <footer id="contact" style="background:#BF1E0C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(48px,6vw,88px); padding-bottom:40px;">
+  <footer id="contact" style="background:#BF1E0C; color:#FFF7FA; padding-left:clamp(20px,4vw,60px); padding-right:clamp(20px,4vw,60px); padding-top:clamp(80px,10vw,160px); padding-bottom:40px;">
     <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:12px clamp(12px,1.6vw,28px); color:#F6B4D0;">
       <span style="flex:none; font-weight:600; font-size:clamp(17px,1.6vw,23px); color:#FFF7FA;">Next client</span>
       <h2 style="font-family:'Anybody','Arial Black',sans-serif; font-size:clamp(72px,19vw,275px); font-stretch:150%; font-weight:900; line-height:0.8; letter-spacing:-0.015em;">YOU?</h2>
@@ -188,7 +188,7 @@ body[data-dc-editor-on] .cur, body[data-dc-capturing] .cur { display: none !impo
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6637}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7406}}'>
 class Component extends DCLogic {
   curHere = 'wrogn.html';
   curPages = {"index.html": {"label": "Faleesha", "bg": "#BF1E0C", "fg": "#F6B4D0", "size": 14.8}, "urban-vault.html": {"label": "Urban Vault", "bg": "#F6B4D0", "fg": "#BF1E0C", "size": 12.4}, "wrogn.html": {"label": "WROGN", "bg": "#BF1E0C", "fg": "#F6B4D0", "size": 16.6}, "meragi.html": {"label": "Meragi", "bg": "#F6B4D0", "fg": "#0D3B2C", "size": 16.8}, "my-story.html": {"label": "My story", "bg": "#FFF7FA", "fg": "#BF1E0C", "size": 14.6}};
